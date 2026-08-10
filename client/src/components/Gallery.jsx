@@ -1,4 +1,4 @@
-const labels = ['Building Entrance', 'Bedroom', 'Common Area', 'Kitchen', 'Washroom', 'Wardrobe & Storage']
+const labels = ['Building Entrance', 'Common Area', 'Kitchen', 'Bathroom', 'Washroom', 'Wardrobe & Storage']
 
 export default function Gallery() {
   return (
