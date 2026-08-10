@@ -66,3 +66,19 @@ The Vite dev server proxies `/api/*` requests to `http://localhost:5000`, so the
 cd client && npm run build     # outputs client/dist
 cd server && npm start         # run with a process manager (pm2) in production
 ```
+
+## 6. Localhost links
+
+- Frontend: http://localhost:5173
+- Backend health check: http://localhost:5000/api/health
+- Rooms API: http://localhost:5000/api/rooms
+
+Start both services locally before opening these links:
+
+```bash
+# Terminal 1
+cd client && npm run dev
+
+# Terminal 2
+cd server && npm run dev
+```
